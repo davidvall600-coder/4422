@@ -1,0 +1,43 @@
+body {margin:0;font-family:Arial;background:#000;color:#fff;}
+
+.header{
+position:sticky;top:0;display:flex;align-items:center;
+background:#111;padding:10px 20px;z-index:1000;
+border-bottom:2px solid #c00000;
+}
+
+.logo{height:50px;margin-right:15px;}
+
+.title{color:#c00000;font-weight:bold;font-size:20px;letter-spacing:2px;}
+
+.hero{
+height:90vh;position:relative;overflow:hidden;
+background:linear-gradient(#111,#222);
+}
+
+.road{
+position:absolute;bottom:0;width:200%;height:120px;
+background:repeating-linear-gradient(
+90deg,#333 0,#333 40px,#555 40px,#555 80px);
+animation:roadMove 2s linear infinite;
+}
+
+@keyframes roadMove{
+from{transform:translateX(0);}
+to{transform:translateX(-200px);}
+}
+
+.bus{
+position:absolute;bottom:60px;left:-200px;
+width:200px;
+animation:busMove 8s linear infinite;
+}
+
+@keyframes busMove{
+0%{left:-200px;}
+100%{left:100%;}
+}
+
+.content{
+position:absolute;top:40%;width:100%;text-align:center;
+}
